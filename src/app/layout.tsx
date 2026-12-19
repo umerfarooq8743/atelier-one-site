@@ -10,6 +10,7 @@ import { Providers } from "@/components/ui/Providers";
 import { RevealObserver } from "@/components/ui/RevealObserver";
 import { MockupDefs } from "@/components/mockups/primitives";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
+import { authorMetadata } from "@/config/author";
 import { siteConfig } from "@/config/site";
 import { JsonLd, organizationJsonLd, softwareJsonLd, websiteJsonLd } from "@/lib/seo";
 
@@ -24,8 +25,8 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
-  authors: [{ name: siteConfig.owner, url: siteConfig.repository }],
-  creator: siteConfig.owner,
+  ...authorMetadata(),
+  publisher: siteConfig.name,
   openGraph: { type: "website", siteName: siteConfig.name, locale: "en" },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
