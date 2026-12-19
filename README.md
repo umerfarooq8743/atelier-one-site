@@ -121,3 +121,13 @@ node scripts/check-clipping.mjs              # text overflowing its box (BASE_UR
   dashboard switches, workspace switcher, FAQ, measurement variants, gallery filters, lightbox keyboard and focus return,
   contact validation and the WhatsApp hand-off
 - the skip link, focus outline and reduced motion
+
+## Author
+
+Designed and engineered by **Umer Farooq**, full-stack software engineer.
+
+- Portfolio: <https://dev-umerfarooq.vercel.app>
+- GitHub: [@umerfarooq8743](https://github.com/umerfarooq8743)
+- LinkedIn: [umerfarooq-dev](https://www.linkedin.com/in/umerfarooq-dev)
+
+The credit comes from one source, `src/config/author.ts`, and is rendered into the footer, the About page, page metadata (`author`, `creator`), JSON-LD (`Person`) and `/humans.txt`. Change it there and every mention follows.

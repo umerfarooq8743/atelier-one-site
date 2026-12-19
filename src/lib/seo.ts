@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { createElement } from "react";
+import { authorPersonJsonLd } from "@/config/author";
 import { siteConfig } from "@/config/site";
 
 interface PageMeta {
@@ -33,14 +34,21 @@ export function organizationJsonLd() {
     name: siteConfig.name,
     url: siteConfig.url,
     logo: `${siteConfig.url}/icon.svg`,
-    founder: { "@type": "Person", name: siteConfig.owner },
+    founder: authorPersonJsonLd(),
     sameAs: [siteConfig.repository],
     ...(siteConfig.contact.email ? { email: siteConfig.contact.email } : {}),
   };
 }
 
 export function websiteJsonLd() {
-  return { "@context": "https://schema.org", "@type": "WebSite", name: siteConfig.name, url: siteConfig.url, description: siteConfig.description };
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteConfig.name,
+    url: siteConfig.url,
+    description: siteConfig.description,
+    creator: { "@id": authorPersonJsonLd()["@id"] },
+  };
 }
 
 export function softwareJsonLd() {
@@ -53,7 +61,7 @@ export function softwareJsonLd() {
     operatingSystem: "Web browser",
     description: siteConfig.description,
     url: siteConfig.url,
-    author: { "@type": "Person", name: siteConfig.owner },
+    author: { "@id": authorPersonJsonLd()["@id"] },
     featureList: [
       "Customer management", "Garment measurements", "Fabric inventory", "Sale and purchase invoices",
       "Stitching order tracking", "Payments", "Employees, loans and wages", "Expenses", "13 business reports",

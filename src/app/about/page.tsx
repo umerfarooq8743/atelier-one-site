@@ -1,6 +1,7 @@
 import { Compass, Layers, Ruler, Scissors } from "lucide-react";
 import { PageHero } from "@/components/sections/PageHero";
 import { CTASection } from "@/components/sections/CTASection";
+import { AuthorSpotlight } from "@/components/layout/AuthorCredit";
 import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { LogoMark } from "@/components/ui/Logo";
@@ -121,6 +122,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <AuthorSpotlight />
       <CTASection />
     </>
   );

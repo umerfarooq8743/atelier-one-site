@@ -5,6 +5,7 @@ import { GitHubIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import { siteConfig } from "@/config/site";
 import { mainNav, productNav } from "@/data/navigation";
 import { features } from "@/data/features";
+import { AuthorCredit } from "./AuthorCredit";
 import { CurrentYear } from "./CurrentYear";
 
 const featureLinks = features.slice(0, 7);
@@ -81,9 +82,12 @@ export function Footer() {
       </div>
 
       <div className="border-t border-line">
-        <div className="container-page flex flex-col gap-3 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© <CurrentYear /> {siteConfig.name}. Product by {siteConfig.owner}.</p>
-          <p>This website stores no inquiry data — contact requests open in WhatsApp or your email app.</p>
+        <div className="container-page flex flex-col gap-5 py-6 text-sm text-muted lg:flex-row lg:items-center lg:justify-between">
+          <div className="space-y-3">
+            <p>© <CurrentYear /> {siteConfig.name}. All rights reserved.</p>
+            <AuthorCredit />
+          </div>
+          <p className="lg:max-w-md lg:text-right">This website stores no inquiry data — contact requests open in WhatsApp or your email app.</p>
         </div>
       </div>
     </footer>

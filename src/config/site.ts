@@ -4,6 +4,7 @@
  * Contact details are NOT hard-coded: they come from environment variables
  * so no invented numbers ever reach production. See `.env.example`.
  */
+import { author } from "./author.ts";
 
 function resolveSiteUrl(): string {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL;
@@ -28,7 +29,7 @@ export const siteConfig = {
     "One connected workspace for managing every detail of a tailoring and fabric business.",
   url: resolveSiteUrl(),
   locale: "en",
-  owner: "Umer Farooq",
+  owner: author.name,
   repository: "https://github.com/umerfarooq8743/RobeApp",
   firstCustomer: "ROBE Cloth & Tailoring",
   trialDays: 14,
