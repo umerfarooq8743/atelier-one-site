@@ -85,7 +85,7 @@ export default function ReportsPage() {
         </div>
       </section>
 
-      <CTASection title="Get Clear Numbers for Your Shop" description="Tell us which numbers you track today and we'll show you the reports that answer them." primary={{ label: "Talk to Our Team", href: "/contact" }} secondary={{ label: "Explore Features", href: "/features" }} />
+      <CTASection title="Get Clear Numbers for Your Shop" description="Tell us which numbers you track today, and software like this can be built with the reports that answer them." primary={{ label: "Get software like this", href: "/contact" }} secondary={{ label: "Explore Features", href: "/features" }} />
     </>
   );
 }

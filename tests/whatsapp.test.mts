@@ -30,7 +30,7 @@ test("sanitizes control characters and whitespace", () => {
 
 test("builds the documented inquiry message", () => {
   const msg = buildInquiryMessage(fields);
-  assert.match(msg, /^Hello Atelier One Team,/);
+  assert.match(msg, /^Hello,\n\nI explored the Atelier One showcase/);
   assert.match(msg, /Name: Ahmed Khan\n/);
   assert.match(msg, /Business: Khan Tailors & Co\.\n/);
   assert.match(msg, /Interested In: Measurements\n/);

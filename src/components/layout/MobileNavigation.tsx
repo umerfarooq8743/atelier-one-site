@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 import { allPages } from "@/data/navigation";
 import { buttonClasses } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 const noop = () => () => {};
 
@@ -130,8 +131,8 @@ export function MobileNavigation({ pathname }: { pathname: string }) {
                       })}
                     </ul>
                   </nav>
-                  <Link href="/contact" onClick={() => setOpen(false)} className={buttonClasses("primary", "md", "mt-6 w-full")}>
-                    Talk to Our Team
+                  <Link href={showcaseNotice.cta.href} onClick={() => setOpen(false)} className={buttonClasses("primary", "md", "mt-6 w-full")}>
+                    {showcaseNotice.cta.label}
                   </Link>
                 </m.div>
               </div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { LogoMark } from "@/components/ui/Logo";
 import { Reveal } from "@/components/ui/Reveal";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 interface CTASectionProps {
   title?: string;
@@ -11,9 +12,9 @@ interface CTASectionProps {
 }
 
 export function CTASection({
-  title = "Bring Your Entire Tailoring Business Together.",
-  description = "Tell us how your shop works today — customers, fabric, workshop and staff — and we'll show you how Atelier One fits.",
-  primary = { label: "Get in Touch", href: "/contact" },
+  title = "Want Software Like This for Your Business?",
+  description = "This site is a showcase — explore every module and screen. If you want software like Atelier One built for how your shop works, get in touch.",
+  primary = { label: showcaseNotice.cta.label, href: showcaseNotice.cta.href },
   secondary = { label: "Explore the Platform", href: "/modules" },
 }: CTASectionProps) {
   return (

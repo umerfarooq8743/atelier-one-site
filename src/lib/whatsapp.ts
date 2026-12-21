@@ -55,9 +55,9 @@ export function buildInquiryMessage(fields: InquiryFields): string {
   };
 
   const lines = [
-    "Hello Atelier One Team,",
+    "Hello,",
     "",
-    "I am interested in learning more about Atelier One.",
+    "I explored the Atelier One showcase and I am interested in software like it for my business.",
     "",
     `Name: ${f.name}`,
     `Business: ${f.business}`,

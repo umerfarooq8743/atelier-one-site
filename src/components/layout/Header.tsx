@@ -11,6 +11,7 @@ import { buttonClasses } from "@/components/ui/Button";
 import { mainNav, productNav } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 import { MobileNavigation } from "./MobileNavigation";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 function isActive(pathname: string, href: string) {
   return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
@@ -129,8 +130,8 @@ export function Header() {
 
         <div className="ml-auto flex items-center gap-2 lg:ml-4">
           <ThemeToggle />
-          <Link href="/contact" className={buttonClasses("primary", "sm", "max-sm:hidden")}>
-            Talk to Our Team
+          <Link href={showcaseNotice.cta.href} className={buttonClasses("primary", "sm", "max-sm:hidden")}>
+            {showcaseNotice.cta.label}
           </Link>
           <MobileNavigation pathname={pathname} />
         </div>

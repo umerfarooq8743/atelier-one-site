@@ -1,6 +1,7 @@
-import { CheckCircle2, Ruler, Sparkles } from "lucide-react";
+import { CheckCircle2, Ruler, Sparkles, Eye } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { DashboardPreview } from "@/components/mockups/DashboardPreview";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 export function Hero() {
   return (
@@ -31,8 +32,12 @@ export function Hero() {
 
           <div className="hero-in mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "220ms" }}>
             <Button href="/modules" size="lg" arrow className="w-full sm:w-auto">Explore Atelier One</Button>
-            <Button href="/contact" size="lg" variant="secondary" className="w-full sm:w-auto">Talk to Us</Button>
+            <Button href={showcaseNotice.cta.href} size="lg" variant="secondary" className="w-full sm:w-auto">{showcaseNotice.cta.label}</Button>
           </div>
+          <p className="hero-in mt-4 inline-flex items-center gap-1.5 text-xs text-muted" style={{ animationDelay: "260ms" }}>
+            <Eye aria-hidden className="size-3.5" />
+            {showcaseNotice.hero}
+          </p>
 
           <ul className="hero-in mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted" style={{ animationDelay: "320ms" }}>
             {["Measurements with history", "Item-level order stages", "13 built-in reports"].map((t) => (

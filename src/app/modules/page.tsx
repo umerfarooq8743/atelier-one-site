@@ -118,7 +118,7 @@ export default function ModulesPage() {
                   {m.note && (
                     <p className="mt-4 flex gap-2 rounded-xl border border-line bg-surface-2 p-3 text-sm text-muted"><Info aria-hidden className="mt-0.5 size-4 shrink-0" />{m.note}</p>
                   )}
-                  <div className="mt-6"><Button href="/contact" size="sm" arrow>{m.cta === "Explore Reports" ? "Discuss reporting needs" : "Talk to Our Team"}</Button></div>
+                  <div className="mt-6"><Button href="/contact" size="sm" arrow>{m.cta === "Explore Reports" ? "Discuss reporting needs" : "Get software like this"}</Button></div>
                 </div>
               </Reveal>
 
@@ -137,7 +137,7 @@ export default function ModulesPage() {
         );
       })}
 
-      <CTASection title="See the Modules Working Together" description="Every module shares its records with the rest. Tell us about your shop and we'll walk through the workflows that matter to you." secondary={{ label: "See How It Works", href: "/workflows" }} />
+      <CTASection title="See the Modules Working Together" description="Every module shares its records with the rest — explore them all above. If you want software like this built around your shop, get in touch." secondary={{ label: "See How It Works", href: "/workflows" }} />
     </>
   );
 }

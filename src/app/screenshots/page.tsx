@@ -41,7 +41,7 @@ export default function ScreenshotsPage() {
           <ScreenGallery items={items} categories={shotCategories} />
         </div>
       </section>
-      <CTASection title="Want to See It With Your Own Workflow?" description="Get in touch and we'll walk through the screens that matter most to your shop." />
+      <CTASection title="Want Software Like This for Your Shop?" description="Every screen here is open to explore. If you want software like Atelier One built for how your shop works, get in touch." />
     </>
   );
 }

@@ -4,10 +4,10 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/config/site";
 
 const steps = [
-  ["Anyone can register", "Sign-up asks for a business name, your name, a work email and a password."],
+  ["Open registration", "In the software, sign-up asks for a business name, the owner's name, a work email and a password."],
   ["A company is created", "Registration creates the company and its private workspace."],
-  ["You become the owner", "The registering user is the Admin owner — and can never be demoted or deactivated."],
-  ["Add your staff", "Users you add belong to your company and sign in with their own email."],
+  ["The creator is the owner", "The registering user is the Admin owner — and can never be demoted or deactivated."],
+  ["Staff join the company", "Users the owner adds belong to that company and sign in with their own email."],
 ];
 
 const isolation = [
