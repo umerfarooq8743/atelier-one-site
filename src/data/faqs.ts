@@ -2,6 +2,7 @@ import type { Faq } from "./types";
 
 export const faqs: Faq[] = [
   { q: "What is Atelier One?", a: "Atelier One is business management software for tailoring shops and fabric retailers. It brings customers, garment measurements, fabric inventory, sale and purchase invoices, workshop order tracking, payments, employees, expenses and reports into one connected workspace." },
+  { q: "Is this website the software itself? Do I need to log in?", a: "No login is needed. This website is a showcase of Atelier One, there to give you a clear idea of the software: every module, page and screen here is open to explore, filled with sample data. If you want software like this for your business, get in touch through the contact page." },
   { q: "Who should use Atelier One?", a: "Tailoring shops, fabric retailers, boutiques, clothing workshops and stitching businesses. The person who creates the account owns the company workspace and adds managers and counter staff as users." },
   { q: "Can Atelier One manage tailoring measurements?", a: "Yes. Measurements are stored on the customer record for Shalwar Kameez, Kurta Pajama, Coat and Waistcoat, with style details such as collar, daman, sleeve, pocket, button and fit (plus lapel and vent where relevant). A history is kept, and each sale-invoice line stores a snapshot of the measurement used." },
   { q: "Can I track stitching orders?", a: "Yes. Every item on a sale invoice has its own stage — In Process, Ready or Delivered. Stages are visible on the invoice, on each employee's assigned work and in the Order Status report." },
@@ -15,8 +16,7 @@ export const faqs: Faq[] = [
   { q: "Does Atelier One provide financial reports?", a: "Yes — 13 reports, including Sales, Purchases, Customer Balances, Expenses, Inventory, Employee Balances, Profit & Loss, Product-wise Sales, Daily Sales, Payment Collections, Order Status, Staff Work and Vendor Purchases." },
   { q: "Can I export reports?", a: "Yes. Reports and lists can be exported as CSV files. Excel (.xlsx) export is not currently available, and sale invoices can be downloaded as PDF." },
   { q: "Does it support light and dark themes?", a: "Yes. The application uses the Graphite & Gold theme in both light and dark modes, and so does this website." },
-  { q: "Is there a free trial?", a: "New companies start on a trial when they create an account. Billing and paid plans are not built into the product yet, and there is no upgrade flow." },
-  { q: "How long does the trial last?", a: "14 days. The app shows \"Trial · N days left\" in the top bar while a company is on trial. Trial expiry does not currently restrict access." },
+  { q: "Does the software have a trial period for new companies?", a: "Yes, inside the software: a company created in Atelier One starts on a 14-day trial, and the app shows \"Trial · N days left\" in the top bar. Billing and paid plans are not built into the product yet, and trial expiry does not restrict access. (This website itself is a showcase — there is nothing to sign up for here.)" },
   { q: "Does Atelier One support mobile devices?", a: "Atelier One is a responsive web application. Below tablet width the sidebar becomes a slide-over menu, and on phones tables turn into labelled cards. There is no separate native mobile app." },
-  { q: "How can I get started?", a: "Get in touch through the contact page to discuss your business and how Atelier One fits your workflow." },
+  { q: "How do I get software like this for my business?", a: "Get in touch through the contact page. Tell us how your shop works, and software like Atelier One can be built around your workflow." },
 ];

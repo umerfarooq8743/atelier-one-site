@@ -78,7 +78,7 @@ export default function WorkflowsPage() {
         </section>
       ))}
 
-      <CTASection title="Map Your Shop's Workflow to Atelier One" description="Every tailoring business works a little differently. Tell us how yours runs and we'll show you where Atelier One fits." primary={{ label: "Discuss Your Business Needs", href: "/contact" }} secondary={{ label: "Explore Modules", href: "/modules" }} />
+      <CTASection title="Want Your Shop's Workflow in Software Like This?" description="Every tailoring business works a little differently. Tell us how yours runs, and software like Atelier One can be built around it." primary={{ label: "Get software like this", href: "/contact" }} secondary={{ label: "Explore Modules", href: "/modules" }} />
     </>
   );
 }

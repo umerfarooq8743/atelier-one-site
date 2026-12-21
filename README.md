@@ -3,6 +3,8 @@
 The public website for **Atelier One**, tailoring and fabric business management software by Umer Farooq
 ([product repository](https://github.com/umerfarooq8743/RobeApp)).
 
+> **This site is a showcase.** It exists to give visitors a clear idea of the software: every module, page and screen is open to explore, and no sign-up or login is ever asked for. Visitors who want software like it are sent to the contact page (“Get software like this”). The wording lives in `src/data/showcase-notice.ts`.
+
 This is a separate, static Next.js site. It doesn't include or change the Atelier One application
 (Angular + Express + MongoDB). It has no database, no authentication, no backend and no form submission server.
 Inquiries open in WhatsApp (or the visitor's email app) with a pre-written message.

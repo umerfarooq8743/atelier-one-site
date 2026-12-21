@@ -12,12 +12,14 @@ import { normalizeWhatsAppNumber } from "@/lib/whatsapp";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "Contact — Talk to the Atelier One Team",
-  description: "Get in touch about Atelier One, the tailoring and fabric business management software. Send an inquiry through WhatsApp or contact us directly.",
+  title: "Contact — Get Software Like Atelier One",
+  description: "This website is a showcase of Atelier One, the tailoring and fabric business management software. Want software like it for your shop? Send an inquiry through WhatsApp or get in touch directly.",
   path: "/contact",
 });
 
-const contactFaqs = faqs.filter((f) => ["Is there a free trial?", "How long does the trial last?", "Does Atelier One support mobile devices?", "How can I get started?"].includes(f.q));
+const contactFaqs = faqs.filter((f) =>
+  ["Is this website the software itself? Do I need to log in?", "How do I get software like this for my business?", "Does Atelier One support mobile devices?"].includes(f.q),
+);
 
 export default function ContactPage() {
   const { whatsapp, email, phone } = siteConfig.contact;
@@ -36,8 +38,8 @@ export default function ContactPage() {
       <PageHero
         crumb={{ name: "Contact", path: "/contact" }}
         eyebrow="Contact"
-        title={<>Let&apos;s Talk About <span className="text-gold">Your Business</span></>}
-        description="Tell us how your shop runs today. We'll come back to you about how Atelier One fits your customers, workshop, stock and staff."
+        title={<>Want Software Like This for <span className="text-gold">Your Business?</span></>}
+        description="This website is a showcase of Atelier One. Tell us how your shop runs today — customers, workshop, stock and staff — and software like it can be built around your workflow."
       />
 
       <section className="pb-24" aria-label="Contact options">
@@ -92,8 +94,8 @@ export default function ContactPage() {
               <h2 className="flex items-center gap-2 font-display text-lg font-semibold"><MessageSquareText aria-hidden className="size-5 text-brass-text" /> What happens next</h2>
               <ol className="mt-4 space-y-3 text-[0.9375rem] text-fg-2">
                 <li className="flex gap-3"><span className="font-display font-semibold text-brass-text">1</span>WhatsApp opens with your inquiry written out — you review it and press send.</li>
-                <li className="flex gap-3"><span className="font-display font-semibold text-brass-text">2</span>The team replies to discuss your business and workflows.</li>
-                <li className="flex gap-3"><span className="font-display font-semibold text-brass-text">3</span>New companies start on a {siteConfig.trialDays}-day trial workspace.</li>
+                <li className="flex gap-3"><span className="font-display font-semibold text-brass-text">2</span>You get a reply to talk through your business and workflows.</li>
+                <li className="flex gap-3"><span className="font-display font-semibold text-brass-text">3</span>Software like Atelier One is shaped around the modules your shop needs.</li>
               </ol>
             </Reveal>
 

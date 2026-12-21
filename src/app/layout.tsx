@@ -13,6 +13,7 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
 import { authorMetadata } from "@/config/author";
 import { siteConfig } from "@/config/site";
 import { JsonLd, organizationJsonLd, softwareJsonLd, websiteJsonLd } from "@/lib/seo";
+import { ShowcaseNotice } from "@/components/layout/ShowcaseNotice";
 
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", display: "swap" });
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
@@ -60,7 +61,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <JsonLd data={[organizationJsonLd(), websiteJsonLd(), softwareJsonLd()]} />
         <Providers>
           <Header />
-          <main id="main">{children}</main>
+          <main id="main" className="relative">
+            <ShowcaseNotice />
+            {children}
+          </main>
           <Footer />
         </Providers>
         <RevealObserver />
